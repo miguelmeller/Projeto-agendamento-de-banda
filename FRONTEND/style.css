@@ -1,0 +1,124 @@
+header {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), 
+                      url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1b2HT_yUZ4kI71Whq5RVpjNayyHW7_cdCJn5HarWSz-3p-r0Jv5hfT9nv&s=10");
+    
+    background-size: cover;
+    background-position: center 20%;
+    
+    height: 250px;
+    width: 100%;
+    margin-bottom: 30px;
+    
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+
+img{
+    width: 50%;
+    border-radius: 20px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #121212;
+    color: #f0f0f0;
+    display: flex;
+    justify-content: center;
+    padding: 30px 15px;
+    flex-direction: column;
+    align-items: center;
+}
+
+main {
+    background-color: #1e1e1e;
+    width: 100%;
+    max-width: 480px;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+}
+
+h1 {
+    font-size: 22px;
+    margin-bottom: 8px;
+    color: #ffffff;
+}
+
+
+p {
+    font-size: 14px;
+    color: #bbbbbb;
+    margin-bottom: 15px;
+}
+
+/* Campos do formulário */
+.campo {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+
+label {
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #e0e0e0;
+}
+
+
+input{
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #444;
+    background-color: #2a2a2a;
+    color: #ffffff;
+    font-size: 15px;
+}
+
+input:focus {
+    outline: none;
+    border-color: #cc0000;
+}
+
+.opcao {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 6px;
+}
+
+.opcao label {
+    margin-bottom: 0;
+    font-weight: normal;
+    cursor: pointer;
+}
+
+
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 20px;
+    background-color: #cc0000;
+    color: #ffffff;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #a30000;
+}

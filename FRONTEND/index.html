@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Racionais</title>
+</head>
+<body>
+
+    <header>
+        <h1>Racionais MC's</h1>
+
+        <h1>Agendamento Oficial de Shows</h1>
+    </header>
+
+    <main>
+
+        <form action="http://localhost:3000/cadastrar-evento" method="POST" class="formulario">
+            <h1>Agende Shows Racionais</h1>
+            <p>Preencha os dados para agendar o show</p>
+
+            <p>Responsável pelo evento</p>
+            <div class="campo">
+                <label for="nome_usuario">Nome:</label>
+                <input 
+                type="text"
+                id="nome_usuario"
+                name="nome_usuario"
+                placeholder="Digite seu nome"
+                required
+                >
+            </div>
+
+            <div class="campo">
+                <label for="email">Email:</label>
+                <input 
+                type="email"
+                id="email"
+                name="email"
+                placeholder="Digite seu email"
+                required
+                >
+            </div>
+
+            <div class="campo">
+                <label for="telefone">Telefone:</label>
+                <input 
+                type="tel"
+                id="telefone"
+                name="telefone"
+                placeholder="Digite seu telefone"
+                >
+            </div>
+
+            <h1>Dados do evento</h1>
+
+            <div class="campo">
+                <label for="nome_evento">Nome do evento:</label>
+                <input 
+                type="text"
+                id="nome_evento"
+                name="nome_evento"
+                placeholder="Digite o nome do evento"
+                required
+                >
+            </div>
+
+            <div class="campo">
+                <label for="data">Data do show</label>
+                <input 
+                type="date" 
+                id="data" 
+                name="data" 
+                required
+                
+                />
+            </div>  
+            
+            <div class="campo">
+                <label for="hora">Horário do show</label>
+                <input 
+                type="time" 
+                id="hora" 
+                name="hora" 
+                
+                />
+            </div>
+
+            <div class="campo">
+                <label for="local">Local:</label>
+                <input 
+                type="text"
+                id="local"
+                name="local"
+                required
+                >
+
+            </div>
+
+            <div class="campo">
+                <label for="duracao">Duração do evento:</label>
+                <input 
+                type="text"
+                id="duracao"
+                name="duracao"
+                placeholder="Ex: 2h 30min"
+                required
+                >
+
+            </div>
+
+            <div class="campo">
+                <label for="publico">Estimativa de público:</label>
+                <input 
+                type="text"
+                id="publico"
+                name="publico"
+                required
+                >
+
+            </div>
+
+            <div class="campo">
+                <label for="">Ambiente</label>
+                <div class="opcao">
+                    <input type="radio" id="Ar-livre" name="ambiente" value="Ar-livre">
+                    <label for="Ar-livre">Ar-livre</label>
+                </div>
+                <div class="opcao">
+                    <input type="radio" id="fechado" name="ambiente" value="fechado">
+                    <label for="fechado">Fechado</label>
+                </div>
+            </div>
+            <button type="submit">Enviar</button>
+
+
+        </form>
+
+
+
+    </main>
+
+
+
+
+
+
+</body>
+</html>

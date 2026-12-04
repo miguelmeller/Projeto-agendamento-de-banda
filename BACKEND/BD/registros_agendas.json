@@ -1,0 +1,27 @@
+[
+  {
+    "id": "21d95fb5-f79c-4cf1-a1af-699cbbbad42c",
+    "email": "miguelmeller670@gmail.com",
+    "telefone": "19992732774",
+    "nome_evento": "Racionais MC's",
+    "data": "2026-12-30",
+    "hora": "13:49",
+    "local": "São Paulo",
+    "duracao": "3h 30min",
+    "publico": "5000",
+    "ambiente": "Ar-livre"
+  },
+  {
+    "id": "2f021b2b-8dd0-4ed4-9cc7-d8cdb02c9f8d",
+    "nome_usuario": "Miguel ",
+    "email": "miguel@123.com",
+    "telefone": "19192391",
+    "nome_evento": "Racionais MC's",
+    "data": "2026-12-20",
+    "hora": "17:00",
+    "local": "Santa Rita",
+    "duracao": "1h",
+    "publico": "2000",
+    "ambiente": "fechado"
+  }
+]
